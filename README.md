@@ -7,7 +7,9 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e" alt="License"></a>
 </p>
 
-Zero-Inflated Gamma GLMM (`glmmTMB`) for daily precipitation occurrence and intensity across 49 Australian weather stations (`142,199` observations, `64.05%` zeros), pooled with Rubin's Rules across five multiply-imputed datasets. **[Read the full report](https://chrisolande.github.io/australian-rainfall-dynamics/).**
+This project models daily rainfall across 49 Australian weather stations (`142,199` observations). Because `64.05%` of days have zero rain and wet days are heavily right-skewed, standard linear regression predicts negative rainfall and misses dry-to-wet dynamics. Instead, it fits a **Zero-Inflated Gamma GLMM** (`glmmTMB`) that models two things jointly: whether it rains on a given day (logistic hurdle) and how much rain falls when it does (Gamma component with station-level random slopes).
+
+Missing sensor readings are handled with multiple imputation and pooled via Rubin's Rules across five datasets. The full analysis, diagnostics, and interactive tables are published in the **[live Quarto report](https://chrisolande.github.io/australian-rainfall-dynamics/)**.
 
 ## Validation (`M6` Final Model)
 
