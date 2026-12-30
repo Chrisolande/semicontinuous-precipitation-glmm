@@ -3,13 +3,13 @@
 <p align="center">
   <a href="https://www.r-project.org/"><img src="https://img.shields.io/badge/R-4.5.x-276dc3?logo=R&logoColor=white" alt="R"></a>
   <a href="https://quarto.org/"><img src="https://img.shields.io/badge/Quarto-1.5%2B-3776ab?logo=quarto&logoColor=white" alt="Quarto"></a>
-  <a href="https://chrisolande.github.io/australian-rainfall-dynamics/"><img src="https://img.shields.io/badge/Report-Live%20Site-0f766e" alt="Live Report"></a>
+  <a href="https://olande.tech/semicontinuous-precipitation-glmm/"><img src="https://img.shields.io/badge/Report-Live%20Site-0f766e" alt="Live Report"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e" alt="License"></a>
 </p>
 
 This project models daily rainfall across 49 Australian weather stations (`142,199` observations). Because `64.05%` of days have zero rain and wet days are heavily right-skewed, standard linear regression predicts negative rainfall and misses dry-to-wet dynamics. Instead, it fits a **Zero-Inflated Gamma GLMM** (`glmmTMB`) that models two things jointly: whether it rains on a given day (logistic hurdle) and how much rain falls when it does (Gamma component with station-level random slopes).
 
-Missing sensor readings are handled with multiple imputation and pooled via Rubin's Rules across five datasets. The full analysis, diagnostics, and interactive tables are published in the **[live Quarto report](https://chrisolande.github.io/australian-rainfall-dynamics/)**.
+Missing sensor readings are handled with multiple imputation and pooled via Rubin's Rules across five datasets. The full analysis, diagnostics, and interactive tables are published in the **[live Quarto report](https://olande.tech/semicontinuous-precipitation-glmm/)**.
 
 ## Validation (`M6` Final Model)
 
